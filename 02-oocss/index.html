@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/oocss-reset.css">
+    <link rel="stylesheet" href="css/oocss-layout.css">
+    <link rel="stylesheet" href="css/oocss-skin.css">
+
+    <title>Arquitecturas CSS - OOCSS</title>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="l-flex l-between l-center l-fixed-top skin-dark p-md">
+    <div>Logo</div>
+
+    <nav>
+        <ul class="l-flex l-gap-md">
+            <li><a class="txt-white a" href="../01-bem/index.html">BEM</a></li>
+            <li><a class="txt-white a" href="index.html">OOCSS</a></li>
+            <li><a class="txt-white a" href="../03-smacss/index.html">SMACSS</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="l-full mt-header p-lg skin-hero txt-center">
+    <h1 class="txt-lg txt-white mb-md">
+        La Pequeña que cambia a Chile
+    </h1>
+
+    <p class="skin-light p-sm txt-sm radius-lg">
+        Una pequeña marioneta nos visita con su tío <strong>Escafandra</strong>.
+    </p>
+</section>
+
+<!-- MAIN LAYOUT -->
+<main class="l-flex l-gap-md l-container">
+
+    <!-- CONTENT -->
+    <section class="l-70">
+        <h2 class="mb-md">
+            El gran montaje de la compañía francesa <em>Royal de Luxe</em>
+        </h2>
+
+        <p class="txt-justify mb-md skin-muted">
+            El show de la Marioneta Gigante es manejado por más de 18 “liliputienses”.
+        </p>
+
+        <h3 class="mb-md">Cronograma de la visita</h3>
+
+        <ul class="l-grid-3 l-gap-sm">
+            <li class="skin-card p-sm txt-center">
+                Jueves 28 de enero
+            </li>
+            <li class="skin-card p-sm txt-center">
+                Viernes 29 de enero
+            </li>
+            <li class="skin-card p-sm txt-center">
+                Sábado 30 de enero
+            </li>
+        </ul>
+    </section>
+
+    <!-- ASIDE -->
+    <aside class="l-30">
+        <img class="radius-lg" src="../img/pequena gigante.jpg" alt="Pequeña Gigante">
+    </aside>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="l-flex l-center skin-dark p-sm">
+    <p class="txt-sm">2025 - todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>

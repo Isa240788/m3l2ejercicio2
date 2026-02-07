@@ -1,0 +1,39 @@
+.header {
+    height: 60px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.header--fixed {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.layout {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+.content {
+    width: 70%;
+}
+
+.aside {
+    width: 30%;
+}
+
+.footer {
+    height: 50px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

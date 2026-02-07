@@ -1,0 +1,13 @@
+.aside {
+    width: 30%;
+}
+
+.aside__imagen {
+    border-radius: 15px;
+}
+
+@media (max-width: 1024px) {
+    .section {
+        width: 100%;
+    }
+}

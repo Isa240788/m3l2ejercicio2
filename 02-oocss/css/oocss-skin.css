@@ -1,0 +1,58 @@
+.skin-dark {
+    background: #000;
+    color: #fff;
+}
+
+.skin-light {
+    background: #fff;
+    color: #000;
+}
+
+.skin-muted {
+    color: #555;
+}
+
+.skin-card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.skin-hero {
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.7)
+    );
+}
+
+.txt-center {
+    text-align: center;
+}
+
+.txt-justify {
+    text-align: justify;
+}
+
+.txt-white {
+    color: #fff;
+}
+
+.txt-sm {
+    font-size: 1rem;
+}
+
+.txt-md {
+    font-size: 1.4rem;
+}
+
+.txt-lg {
+    font-size: 3rem;
+}
+
+.radius-lg {
+    border-radius: 15px;
+}
+
+.a:hover{
+    text-decoration: underline;
+}
